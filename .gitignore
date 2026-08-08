@@ -1,0 +1,14 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Datos temporales
+*.tmp
+*.log
+
+# Archivos del sistema
+.DS_Store

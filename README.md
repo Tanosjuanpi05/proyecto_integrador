@@ -57,7 +57,7 @@ Este proyecto aplica el ciclo completo de análisis de datos sobre un dataset in
 ## Cómo ejecutar
 
 ```bash
-# Crear y activar entorno virtual
+# Desde esta carpeta, crear y activar entorno virtual
 python3 -m venv .venv
 source .venv/bin/activate  # En Windows: .venv\Scripts\activate
 
@@ -67,6 +67,8 @@ pip install pandas matplotlib seaborn jupyter
 # Ejecutar el notebook
 jupyter notebook ProyectoIntegrador_VentasTienda.ipynb
 ```
+
+> En este entregable se usó un entorno virtual ubicado en la carpeta raíz del diplomado (`../.venv`). Si prefieres, puedes crear uno propio dentro de esta carpeta del proyecto.
 
 ## Conclusiones
 
