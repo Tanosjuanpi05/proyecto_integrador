@@ -1,0 +1,13 @@
+# Entornos virtuales
+venv/
+.env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Archivos de salida
+*.html
+*.pdf
+
+# Datos grandes (opcional, si no se quieren versionar)
+# *.csv
